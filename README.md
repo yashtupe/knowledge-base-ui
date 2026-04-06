@@ -1,16 +1,157 @@
-# React + Vite
+# 🚀 Knowledge Base UI (React + Tailwind)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Overview
 
-Currently, two official plugins are available:
+This project is a **responsive front-end application** built using **React** and **Tailwind CSS**, replicating the provided Figma design for a Knowledge Base system.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application focuses on:
 
-## React Compiler
+* Pixel-accurate UI implementation
+* Clean component-based architecture
+* Smooth user interactions
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🎯 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🖥️ Screen 1: Knowledge Base Dashboard
+
+* Sidebar with navigation (Workspace, Projects, Admin)
+* Header with:
+
+  * Workspace selector
+  * Global search bar
+  * Notification (bell) icon
+  * User profile avatar
+* Knowledge Base cards with:
+
+  * Title, description, and metadata
+  * Hover-ready UI (clean & minimal)
+* Top action bar:
+
+  * Search input
+  * **+ Create New** button
+* Pagination footer:
+
+  * Rows count
+  * Page info
+  * Navigation buttons (First, Prev, Next, Last)
+
+---
+
+### 🪟 Screen 2: Create New Modal
+
+* Right-side sliding panel
+* Form fields:
+
+  * Name (required)
+  * Description
+  * Vector Store (dropdown)
+  * LLM Embedding Model (dropdown)
+* Clean layout with proper spacing and labels
+* Bottom-right aligned **Create** button
+
+---
+
+## 🧱 Tech Stack
+
+* **Frontend Framework:** React (Vite)
+* **Styling:** Tailwind CSS
+* **Icons:** Lucide React
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+├── components/
+│   ├── Sidebar.jsx
+│   ├── Header.jsx
+│   ├── Card.jsx
+│   ├── Footer.jsx
+│   ├── Modal.jsx
+│
+├── pages/
+│   ├── Home.jsx
+│
+├── App.jsx
+├── main.jsx
+```
+
+---
+
+## ⚙️ Setup Instructions
+
+### 1️⃣ Clone the repository
+
+```bash
+git clone https://github.com/yashtupe/knowledge-base-ui.git
+cd knowledge-base-ui
+```
+
+### 2️⃣ Install dependencies
+
+```bash
+npm install
+```
+
+### 3️⃣ Run the development server
+
+```bash
+npm run dev
+```
+
+### 4️⃣ Open in browser
+
+```
+http://localhost:5173/
+```
+
+---
+
+## 🎨 Design Details
+
+* **Primary Color:** `#4F46E5`
+* **Secondary Color:** `#1E1B4B`
+* Focus on:
+
+  * Consistent spacing
+  * Typography hierarchy
+  * Clean UI alignment
+
+---
+
+## 🧠 Key Implementation Highlights
+
+* Built using **functional components and hooks**
+* Reusable components (Sidebar, Header, Card, Modal)
+* Clean separation of concerns
+* Responsive layout using Flexbox & Grid
+* Modal state handled using React `useState`
+
+---
+
+## 📸 Screenshots
+
+> Add your UI screenshots here before submission
+![alt text](<image2.png>)
+![alt text](<image1.png>)
+---
+
+## 🚀 Future Improvements
+
+* Add full responsiveness (mobile/tablet)
+* Integrate backend APIs
+* Add form validation
+* Add animations & transitions
+* Improve accessibility (ARIA roles)
+
+---
+
+## 👨‍💻 Author
+
+**Yash Tupe**
+M.Tech CSE @ IIIT Delhi
+
+---
